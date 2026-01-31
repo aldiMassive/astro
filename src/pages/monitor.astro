@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryHeader from '../components/CategoryHeader.astro';
+import ProductCard from '../components/ProductCard.astro';
+import data from '../data/peripherals.json';
+
+const monitors = data.monitor;
+---
+
+<BaseLayout 
+  title="Monitor Gaming Terbaik - GameGear" 
+  description="Rekomendasi monitor gaming dengan refresh rate tinggi dan visual tajam."
+  currentPath="/monitor"
+>
+  <CategoryHeader 
+    title="Monitor Gaming" 
+    description="Monitor gaming dengan refresh rate tinggi, resolusi tajam, dan respons cepat untuk pengalaman visual gaming terbaik."
+    icon="🖥️"
+  />
+
+  <div class="product-grid">
+    {monitors.map((item) => (
+      <ProductCard 
+        nama={item.nama}
+        brand={item.brand}
+        deskripsi={item.deskripsi}
+        link={item.link}
+      />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media screen and (min-width: 640px) {
+    .product-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .product-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+</style>

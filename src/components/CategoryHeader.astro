@@ -1,0 +1,90 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  icon: string;
+}
+
+const { title, description, icon } = Astro.props;
+---
+
+<div class="category-header">
+  <div class="icon-wrapper">
+    <span class="category-icon">{icon}</span>
+  </div>
+  <div class="header-content">
+    <h1 class="category-title">{title}</h1>
+    <p class="category-desc">{description}</p>
+  </div>
+</div>
+
+<style>
+  .category-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+  }
+
+  .icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: var(--accent-soft);
+    border-radius: 1rem;
+    flex-shrink: 0;
+  }
+
+  .category-icon {
+    font-size: 2rem;
+  }
+
+  .header-content {
+    flex: 1;
+  }
+
+  .category-title {
+    margin: 0 0 0.5rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .category-desc {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* Mobile styles */
+  @media screen and (max-width: 640px) {
+    .category-header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+    }
+
+    .icon-wrapper {
+      width: 56px;
+      height: 56px;
+    }
+
+    .category-icon {
+      font-size: 1.75rem;
+    }
+
+    .category-title {
+      font-size: 1.5rem;
+    }
+
+    .category-desc {
+      font-size: 0.9rem;
+    }
+  }
+</style>

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryHeader from '../components/CategoryHeader.astro';
+import ProductCard from '../components/ProductCard.astro';
+import data from '../data/peripherals.json';
+
+const headsets = data.headset;
+---
+
+<BaseLayout 
+  title="Headset Gaming Terbaik - GameGear" 
+  description="Rekomendasi headset gaming terbaik untuk pengalaman audio imersif."
+  currentPath="/headset"
+>
+  <CategoryHeader 
+    title="Headset Gaming" 
+    description="Koleksi headset gaming terbaik dengan kualitas audio premium untuk pengalaman gaming yang imersif dan komunikasi yang jernih."
+    icon="🎧"
+  />
+
+  <div class="product-grid">
+    {headsets.map((item) => (
+      <ProductCard 
+        nama={item.nama}
+        brand={item.brand}
+        deskripsi={item.deskripsi}
+        link={item.link}
+      />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media screen and (min-width: 640px) {
+    .product-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .product-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+</style>

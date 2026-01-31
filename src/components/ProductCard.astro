@@ -1,0 +1,115 @@
+---
+interface Props {
+  nama: string;
+  brand: string;
+  deskripsi: string;
+  link: string;
+}
+
+const { nama, brand, deskripsi, link } = Astro.props;
+---
+
+<article class="product-card">
+  <div class="card-header">
+    <div class="brand-badge">{brand}</div>
+  </div>
+  
+  <div class="card-body">
+    <h3 class="product-name">{nama}</h3>
+    <p class="product-desc">{deskripsi}</p>
+  </div>
+  
+  <div class="card-footer">
+    <a href={link} class="buy-link" target="_blank" rel="noopener noreferrer">
+      <span>Lihat Produk</span>
+      <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+    </a>
+  </div>
+</article>
+
+<style>
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card);
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .product-card:hover {
+    border-color: var(--accent-primary);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+  }
+
+  .card-header {
+    padding: 1rem 1rem 0;
+  }
+
+  .brand-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    background: var(--accent-soft);
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+  }
+
+  .card-body {
+    flex: 1;
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .product-name {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.4;
+  }
+
+  .product-desc {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .card-footer {
+    padding: 0 1rem 1rem;
+  }
+
+  .buy-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--accent-primary);
+    background: var(--accent-soft);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .buy-link:hover {
+    color: var(--bg-primary);
+    background: var(--accent-primary);
+  }
+
+  .arrow-icon {
+    transition: transform 0.2s ease;
+  }
+
+  .buy-link:hover .arrow-icon {
+    transform: translateX(2px);
+  }
+</style>

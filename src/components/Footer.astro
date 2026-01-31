@@ -1,0 +1,154 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <a href="/" class="brand-link">
+        <div class="brand-dot"></div>
+        <span class="brand-text">Game<span class="highlight">Gear</span></span>
+      </a>
+      <p class="brand-desc">Rekomendasi gaming peripheral terbaik untuk setup gaming kamu.</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="link-group">
+        <h4 class="link-title">Kategori</h4>
+        <ul class="link-list">
+          <li><a href="/headset">Headset</a></li>
+          <li><a href="/controller">Controller</a></li>
+          <li><a href="/monitor">Monitor</a></li>
+          <li><a href="/keyboard">Keyboard</a></li>
+        </ul>
+      </div>
+
+      <div class="link-group">
+        <h4 class="link-title">Lainnya</h4>
+        <ul class="link-list">
+          <li><a href="/mouse">Mouse</a></li>
+          <li><a href="/mousepad">Mousepad</a></li>
+          <li><a href="/speaker">Speaker</a></li>
+          <li><a href="/vr">VR & Lainnya</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; {currentYear} GameGear. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--footer-bg);
+    color: white;
+    margin-top: auto;
+    transition: var(--transition-theme);
+  }
+
+  .footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-brand {
+    max-width: 300px;
+  }
+
+  .brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    margin-bottom: 0.75rem;
+  }
+
+  .brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+  }
+
+  .brand-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+  }
+
+  .highlight {
+    color: var(--accent-primary);
+  }
+
+  .brand-desc {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--footer-text);
+    line-height: 1.6;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .link-title {
+    margin: 0 0 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .link-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .link-list a {
+    font-size: 0.875rem;
+    color: var(--footer-text);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .link-list a:hover {
+    color: var(--accent-primary);
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .footer-bottom p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--footer-text);
+  }
+
+  /* Tablet and up */
+  @media screen and (min-width: 768px) {
+    .footer-container {
+      grid-template-columns: 1fr auto;
+      align-items: start;
+    }
+
+    .footer-links {
+      gap: 3rem;
+    }
+  }
+</style>

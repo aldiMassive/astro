@@ -1,0 +1,292 @@
+{
+  "judul": "Rekomendasi Gaming Peripheral Terbaik 2026",
+  "pengenalan": "Halaman ini menyajikan rekomendasi peripheral gaming terbaik untuk berbagai kebutuhan: kompetitif, streaming, dan kenyamanan. Setiap kategori berisi 5 pilihan populer beserta deskripsi singkat dan link dummy untuk referensi pembelian.",
+  "headset": [
+    {
+      "nama": "Arctis Pro Wireless",
+      "brand": "SteelSeries",
+      "deskripsi": "Headset nirkabel berkualitas studio dengan suara jernih dan mikrofon ClearCast, nyaman untuk sesi panjang.",
+      "link": "https://example.com/product-headset-1"
+    },
+    {
+      "nama": "BlackShark V2",
+      "brand": "Razer",
+      "deskripsi": "Headset ringan dengan driver Trinity dan isolasi suara yang baik, cocok untuk gaming kompetitif.",
+      "link": "https://example.com/product-headset-2"
+    },
+    {
+      "nama": "HyperX Cloud II",
+      "brand": "HyperX",
+      "deskripsi": "Kenyamanan tinggi dengan suara seimbang dan mikrofon yang mudah dilepas; nilai bagus untuk harganya.",
+      "link": "https://example.com/product-headset-3"
+    },
+    {
+      "nama": "Logitech G Pro X",
+      "brand": "Logitech",
+      "deskripsi": "Desain profesional dengan profil suara yang disesuaikan dan mic Blue Voice untuk komunikasi jelas.",
+      "link": "https://example.com/product-headset-4"
+    },
+    {
+      "nama": "Sony INZONE H9",
+      "brand": "Sony",
+      "deskripsi": "Headset wireless dengan ANC dan kualitas audio yang kuat untuk hybrid gaming dan multimedia.",
+      "link": "https://example.com/product-headset-5"
+    }
+  ],
+  "controller": [
+    {
+      "nama": "Xbox Wireless Controller (Elite Series 2)",
+      "brand": "Microsoft",
+      "deskripsi": "Controller premium dengan trigger stop, thumbstick yang dapat diganti, dan kustomisasi lengkap.",
+      "link": "https://example.com/product-controller-1"
+    },
+    {
+      "nama": "DualSense Wireless Controller",
+      "brand": "Sony",
+      "deskripsi": "Controller dengan haptic feedback dan adaptive triggers yang meningkatkan imersi di game yang mendukung.",
+      "link": "https://example.com/product-controller-2"
+    },
+    {
+      "nama": "Nintendo Switch Pro Controller",
+      "brand": "Nintendo",
+      "deskripsi": "Controller nyaman untuk sesi panjang dengan baterai tahan lama dan build solid untuk Switch.",
+      "link": "https://example.com/product-controller-3"
+    },
+    {
+      "nama": "Razer Wolverine V2",
+      "brand": "Razer",
+      "deskripsi": "Controller wired kompetitif untuk PC/Xbox dengan tombol tambahan dan respons cepat.",
+      "link": "https://example.com/product-controller-4"
+    },
+    {
+      "nama": "8BitDo Pro 2",
+      "brand": "8BitDo",
+      "deskripsi": "Controller serbaguna dengan profil yang dapat disesuaikan, cocok untuk retro dan modern gaming.",
+      "link": "https://example.com/product-controller-5"
+    }
+  ],
+  "monitor": [
+    {
+      "nama": "Odyssey G8",
+      "brand": "Samsung",
+      "deskripsi": "Monitor 4K dengan refresh rate tinggi dan dukungan HDR kuat untuk pengalaman visual tajam.",
+      "link": "https://example.com/product-monitor-1"
+    },
+    {
+      "nama": "ROG Swift PG259QN",
+      "brand": "ASUS",
+      "deskripsi": "Monitor 360Hz untuk kompetitif esports; latensi sangat rendah dan performa responsif.",
+      "link": "https://example.com/product-monitor-2"
+    },
+    {
+      "nama": "LG 27GN950",
+      "brand": "LG",
+      "deskripsi": "Monitor 4K Nano IPS dengan color accuracy baik untuk gaming sekaligus konten kreator.",
+      "link": "https://example.com/product-monitor-3"
+    },
+    {
+      "nama": "AOC Agon AG273QZ",
+      "brand": "AOC",
+      "deskripsi": "1440p dengan refresh rate tinggi dan panel cepat—pilihan seimbang untuk kualitas dan performa.",
+      "link": "https://example.com/product-monitor-4"
+    },
+    {
+      "nama": "Dell Alienware AW3423DW",
+      "brand": "Dell",
+      "deskripsi": "Ultrawide QD-OLED yang menawarkan kontras luar biasa dan imersi layar lebar untuk game simulasi.",
+      "link": "https://example.com/product-monitor-5"
+    }
+  ],
+  "gaming_pc_laptop": [
+    {
+      "nama": "ROG Strix G15",
+      "brand": "ASUS",
+      "deskripsi": "Laptop gaming seimbang dengan CPU dan GPU modern, pendinginan efektif untuk performa stabil.",
+      "link": "https://example.com/product-gamingpc-1"
+    },
+    {
+      "nama": "Legion 7",
+      "brand": "Lenovo",
+      "deskripsi": "Laptop bertenaga untuk gaming dan pekerjaan produktivitas dengan build premium dan layar cepat.",
+      "link": "https://example.com/product-gamingpc-2"
+    },
+    {
+      "nama": "MSI GE76 Raider",
+      "brand": "MSI",
+      "deskripsi": "Desktop replacement laptop dengan GPU desktop-class dan opsi upgrade memori/storage luas.",
+      "link": "https://example.com/product-gamingpc-3"
+    },
+    {
+      "nama": "NZXT Streaming PC (prebuilt)",
+      "brand": "NZXT",
+      "deskripsi": "PC rakitan prebuilt yang dioptimalkan untuk streaming dan gaming dengan estetika minimalis.",
+      "link": "https://example.com/product-gamingpc-4"
+    },
+    {
+      "nama": "Intel NUC Enthusiast",
+      "brand": "Intel",
+      "deskripsi": "Mini PC bertenaga untuk gaming dan produksi konten yang mudah ditempatkan di setup kecil.",
+      "link": "https://example.com/product-gamingpc-5"
+    }
+  ],
+  "keyboard": [
+    {
+      "nama": "BlackWidow V4 Pro",
+      "brand": "Razer",
+      "deskripsi": "Keyboard mekanis dengan switch Razer dan fitur macro/lighting lengkap untuk gamer pro.",
+      "link": "https://example.com/product-keyboard-1"
+    },
+    {
+      "nama": "Corsair K100 RGB",
+      "brand": "Corsair",
+      "deskripsi": "Keyboard high-end dengan polling rate tinggi dan modul kontrol iCUE untuk kustomisasi maksimal.",
+      "link": "https://example.com/product-keyboard-2"
+    },
+    {
+      "nama": "Keychron K8 (Hot-swappable)",
+      "brand": "Keychron",
+      "deskripsi": "Mechanical wireless/USB keyboard yang fleksibel, cocok untuk kerja dan gaming santai.",
+      "link": "https://example.com/product-keyboard-3"
+    },
+    {
+      "nama": "Ducky One 3",
+      "brand": "Ducky",
+      "deskripsi": "Keyboard mekanis berkualitas dengan stabilitas tinggi dan opsi switch beragam.",
+      "link": "https://example.com/product-keyboard-4"
+    },
+    {
+      "nama": "Akko 3068",
+      "brand": "Akko",
+      "deskripsi": "Compact 65% dengan desain ergonomis dan kombinasi estetika yang menarik.",
+      "link": "https://example.com/product-keyboard-5"
+    }
+  ],
+  "mouse": [
+    {
+      "nama": "Logitech G Pro X Superlight",
+      "brand": "Logitech",
+      "deskripsi": "Mouse ultralight untuk kompetitif dengan sensor akurat dan bentuk ergonomis netral.",
+      "link": "https://example.com/product-mouse-1"
+    },
+    {
+      "nama": "Razer DeathAdder V3",
+      "brand": "Razer",
+      "deskripsi": "Mouse ergonomis klasik dengan sensor presisi dan build tahan lama untuk gaming harian.",
+      "link": "https://example.com/product-mouse-2"
+    },
+    {
+      "nama": "Glorious Model O",
+      "brand": "Glorious",
+      "deskripsi": "Mouse ringan berlubang dengan kabel fleksibel dan performa tinggi untuk FPS.",
+      "link": "https://example.com/product-mouse-3"
+    },
+    {
+      "nama": "SteelSeries Rival 5",
+      "brand": "SteelSeries",
+      "deskripsi": "Mouse multi-button yang ideal untuk MMOs dan game yang butuh banyak binding.",
+      "link": "https://example.com/product-mouse-4"
+    },
+    {
+      "nama": "Finalmouse Starlight-12",
+      "brand": "Finalmouse",
+      "deskripsi": "Mouse premium super ringan dengan desain unik dan sensor berkualitas tinggi.",
+      "link": "https://example.com/product-mouse-5"
+    }
+  ],
+  "mousepad": [
+    {
+      "nama": "Corsair MM300 Pro",
+      "brand": "Corsair",
+      "deskripsi": "Mousepad kain besar dengan permukaan halus untuk tracking konsisten dan kenyamanan meja.",
+      "link": "https://example.com/product-mousepad-1"
+    },
+    {
+      "nama": "SteelSeries QcK XXL",
+      "brand": "SteelSeries",
+      "deskripsi": "Mousepad ukuran ekstra-lebar yang memberikan ruang luas untuk gerakan mouse bebas.",
+      "link": "https://example.com/product-mousepad-2"
+    },
+    {
+      "nama": "Razer Gigantus V2",
+      "brand": "Razer",
+      "deskripsi": "Permukaan mikrotextured yang dioptimalkan untuk kecepatan dan kontrol.",
+      "link": "https://example.com/product-mousepad-3"
+    },
+    {
+      "nama": "Glorious 3XL Extended",
+      "brand": "Glorious",
+      "deskripsi": "Mousepad extended yang juga menutupi area keyboard, cocok untuk setup minimalis.",
+      "link": "https://example.com/product-mousepad-4"
+    },
+    {
+      "nama": "Logitech G640",
+      "brand": "Logitech",
+      "deskripsi": "Mousepad low-friction untuk sensor yang butuh gesekan minimal dan konsistensi tracking.",
+      "link": "https://example.com/product-mousepad-5"
+    }
+  ],
+  "speaker": [
+    {
+      "nama": "Audioengine A2+",
+      "brand": "Audioengine",
+      "deskripsi": "Speaker desktop kompak dengan suara jernih dan bass punchy, cocok untuk gaming dan musik.",
+      "link": "https://example.com/product-speaker-1"
+    },
+    {
+      "nama": "Logitech G560 LIGHTSYNC",
+      "brand": "Logitech",
+      "deskripsi": "Speaker gaming dengan RGB terintegrasi dan soundstage yang immersive untuk game.",
+      "link": "https://example.com/product-speaker-2"
+    },
+    {
+      "nama": "Creative Pebble Plus",
+      "brand": "Creative",
+      "deskripsi": "Speaker 2.1 terjangkau dengan subwoofer kecil untuk pengalaman audio yang lebih kaya.",
+      "link": "https://example.com/product-speaker-3"
+    },
+    {
+      "nama": "Klipsch ProMedia 2.1",
+      "brand": "Klipsch",
+      "deskripsi": "Sistem speaker kuat dengan kualitas audio mendetail dan subwoofer bertenaga.",
+      "link": "https://example.com/product-speaker-4"
+    },
+    {
+      "nama": "Edifier R1280DB",
+      "brand": "Edifier",
+      "deskripsi": "Monitor speaker dengan konektivitas Bluetooth dan kontrol tone untuk fleksibilitas penggunaan.",
+      "link": "https://example.com/product-speaker-5"
+    }
+  ],
+  "vr_lainnya": [
+    {
+      "nama": "Meta Quest 3",
+      "brand": "Meta",
+      "deskripsi": "Headset VR all-in-one dengan performa tinggi tanpa kabel, cocok untuk game dan pengalaman imersif.",
+      "link": "https://example.com/product-vr-1"
+    },
+    {
+      "nama": "Valve Index Kit",
+      "brand": "Valve",
+      "deskripsi": "Sistem VR high-end dengan refresh rate tinggi dan controllers presisi untuk pengalaman terbaik.",
+      "link": "https://example.com/product-vr-2"
+    },
+    {
+      "nama": "HTC Vive Pro 2",
+      "brand": "HTC",
+      "deskripsi": "Headset VR dengan resolusi tinggi dan dukungan ekosistem Vive untuk aplikasi profesional dan game.",
+      "link": "https://example.com/product-vr-3"
+    },
+    {
+      "nama": "Sony PlayStation VR2",
+      "brand": "Sony",
+      "deskripsi": "VR untuk PlayStation 5 dengan fitur haptic dan grafis terintegrasi untuk judul eksklusif.",
+      "link": "https://example.com/product-vr-4"
+    },
+    {
+      "nama": "Hori Fighting Stick",
+      "brand": "Hori",
+      "deskripsi": "Peripheral lain yang populer untuk genre fighting; build solid dan input responsif.",
+      "link": "https://example.com/product-vr-5"
+    }
+  ]
+}

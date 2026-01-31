@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryHeader from '../components/CategoryHeader.astro';
+import ProductCard from '../components/ProductCard.astro';
+import data from '../data/peripherals.json';
+
+const mice = data.mouse;
+---
+
+<BaseLayout 
+  title="Mouse Gaming Terbaik - GameGear" 
+  description="Rekomendasi mouse gaming dengan sensor presisi tinggi."
+  currentPath="/mouse"
+>
+  <CategoryHeader 
+    title="Mouse Gaming" 
+    description="Mouse gaming dengan sensor presisi tinggi, desain ergonomis, dan bobot ringan untuk performa kompetitif terbaik."
+    icon="🖱️"
+  />
+
+  <div class="product-grid">
+    {mice.map((item) => (
+      <ProductCard 
+        nama={item.nama}
+        brand={item.brand}
+        deskripsi={item.deskripsi}
+        link={item.link}
+      />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media screen and (min-width: 640px) {
+    .product-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .product-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+</style>

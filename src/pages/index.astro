@@ -1,11 +1,278 @@
----
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import data from '../data/peripherals.json';
+
+const categories = [
+  { name: "Headset", href: "/headset", icon: "🎧", count: data.headset.length },
+  { name: "Controller", href: "/controller", icon: "🎮", count: data.controller.length },
+  { name: "Monitor", href: "/monitor", icon: "🖥️", count: data.monitor.length },
+  { name: "Keyboard", href: "/keyboard", icon: "⌨️", count: data.keyboard.length },
+  { name: "Mouse", href: "/mouse", imcon: "🖱️", count: data.mouse.length },
+  { name: "PC & Laptop", href: "/pc", icon: "💻", count: data.gaming_pc_laptop.length },
+];
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout currentPath="/">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Temukan <span class="highlight">Gear Gaming</span> Terbaikmu
+      </h1>
+      <p class="hero-desc">{data.pengenalan}</p>
+      <a href="/headset" class="hero-cta">
+        Mulai Jelajahi
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Categories Grid -->
+  <section class="categories-section">
+    <h2 class="section-title">Kategori Produk</h2>
+    <div class="categories-grid">
+      {categories.map((cat) => (
+        <a href={cat.href} class="category-card">
+          <span class="category-icon">{cat.icon}</span>
+          <div class="category-info">
+            <h3 class="category-name">{cat.name}</h3>
+            <span class="category-count">{cat.count} produk</span>
+          </div>
+          <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Featured Section -->
+  <section class="featured-section">
+    <div class="featured-card">
+      <div class="featured-content">
+        <span class="featured-badge">🔥 Best Picks</span>
+        <h3 class="featured-title">Rekomendasi Pilihan Editor</h3>
+        <p class="featured-desc">Lihat produk-produk terbaik yang kami rekomendasikan berdasarkan performa, value, dan popularitas.</p>
+        <a href="/rekomendasi" class="featured-link">Lihat Rekomendasi →</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* ========== HERO SECTION ========== */
+  .hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: var(--hero-gradient);
+    border-radius: 1.5rem;
+    margin-bottom: 2.5rem;
+    border: 1px solid var(--border-color);
+    transition: var(--transition-theme);
+  }
+
+  .hero-content {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 1rem;
+    line-height: 1.2;
+  }
+
+  .highlight {
+    color: var(--accent-primary);
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0 0 1.5rem;
+    line-height: 1.6;
+  }
+
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--bg-primary);
+    background: var(--accent-gradient);
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .hero-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    filter: brightness(1.1);
+  }
+
+  /* ========== CATEGORIES SECTION ========== */
+  .categories-section {
+    margin-bottom: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 1.25rem;
+  }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .category-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .category-card:hover {
+    border-color: var(--accent-primary);
+    box-shadow: var(--shadow-md);
+  }
+
+  .category-icon {
+    font-size: 1.75rem;
+    flex-shrink: 0;
+  }
+
+  .category-info {
+    flex: 1;
+  }
+
+  .category-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+  }
+
+  .category-count {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+  }
+
+  .arrow {
+    color: var(--text-muted);
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+  }
+
+  .category-card:hover .arrow {
+    color: var(--accent-primary);
+    transform: translateX(4px);
+  }
+
+  /* ========== FEATURED SECTION ========== */
+  .featured-section {
+    margin-bottom: 2rem;
+  }
+
+  .featured-card {
+    background: var(--featured-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+  }
+
+  .featured-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .featured-badge {
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.15);
+    border-radius: 9999px;
+    margin-bottom: 0.75rem;
+  }
+
+  .featured-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 0.5rem;
+  }
+
+  .featured-desc {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 1.25rem;
+    line-height: 1.6;
+  }
+
+  .featured-link {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .featured-link:hover {
+    filter: brightness(1.2);
+  }
+
+  /* ========== RESPONSIVE ========== */
+  @media screen and (min-width: 640px) {
+    .hero {
+      padding: 4rem 2rem;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+    }
+
+    .categories-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .hero-title {
+      font-size: 3rem;
+    }
+
+    .hero-desc {
+      font-size: 1.125rem;
+    }
+
+    .categories-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .featured-content {
+      padding: 2.5rem;
+    }
+
+    .featured-title {
+      font-size: 1.5rem;
+    }
+  }
+</style>

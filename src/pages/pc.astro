@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryHeader from '../components/CategoryHeader.astro';
+import ProductCard from '../components/ProductCard.astro';
+import data from '../data/peripherals.json';
+
+const pcs = data.gaming_pc_laptop;
+---
+
+<BaseLayout 
+  title="Gaming PC & Laptop Terbaik - GameGear" 
+  description="Rekomendasi gaming PC dan laptop bertenaga tinggi."
+  currentPath="/pc"
+>
+  <CategoryHeader 
+    title="Gaming PC & Laptop" 
+    description="PC dan laptop gaming bertenaga tinggi dengan komponen premium untuk menjalankan game AAA dengan performa maksimal."
+    icon="💻"
+  />
+
+  <div class="product-grid">
+    {pcs.map((item) => (
+      <ProductCard 
+        nama={item.nama}
+        brand={item.brand}
+        deskripsi={item.deskripsi}
+        link={item.link}
+      />
+    ))}
+  </div>
+</BaseLayout>
+
+<style>
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  @media screen and (min-width: 640px) {
+    .product-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .product-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+  }
+</style>
